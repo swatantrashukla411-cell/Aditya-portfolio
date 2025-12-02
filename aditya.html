@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Upreti | Content Writer & SEO Specialist</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter font for a clean, modern look -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7; /* Light background */
+            color: #1f2937; /* Gray 800 for text */
+        }
+        .accent-color {
+            background-color: #3b82f6; /* Blue 500 - sporty feel */
+        }
+        .accent-text {
+            color: #3b82f6;
+        }
+        .hover-lift:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav id="navbar" class="sticky top-0 z-50 bg-white shadow-md transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="#hero" class="text-xl font-bold accent-text">Aditya Upreti</a>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#about" class="text-gray-600 hover:accent-text transition duration-150">About</a>
+                    <a href="#skills" class="text-gray-600 hover:accent-text transition duration-150">Skills</a>
+                    <a href="#experience" class="text-gray-600 hover:accent-text transition duration-150">Experience</a>
+                    <a href="#portfolio" class="text-gray-600 hover:accent-text transition duration-150">Portfolio</a>
+                    <a href="#contact" class="px-3 py-1 border-2 border-blue-500 rounded-full text-blue-500 hover:bg-blue-50 transition duration-150">Contact</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <svg class="w-6 h-6 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-center bg-white shadow-lg">
+                <a href="#about" class="block py-2 text-gray-700 hover:bg-gray-100 rounded-md">About</a>
+                <a href="#skills" class="block py-2 text-gray-700 hover:bg-gray-100 rounded-md">Skills</a>
+                <a href="#experience" class="block py-2 text-gray-700 hover:bg-gray-100 rounded-md">Experience</a>
+                <a href="#portfolio" class="block py-2 text-gray-700 hover:bg-gray-100 rounded-md">Portfolio</a>
+                <a href="#contact" class="block py-2 text-blue-500 font-semibold hover:bg-blue-50 rounded-md">Contact Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- 1. Hero Section -->
+        <section id="hero" class="py-20 lg:py-32 flex items-center min-h-[60vh]">
+            <div class="text-center lg:text-left">
+                <h1 class="text-5xl lg:text-7xl font-extrabold text-gray-900 mb-4 animate-pulse">Aditya Upreti</h1>
+                <p class="text-xl lg:text-2xl font-medium accent-text mb-6">
+                    Content Writer | SEO Specialist | Blogger | Sports Enthusiast
+                </p>
+                <p class="text-gray-600 max-w-3xl mx-auto lg:mx-0 mb-10 text-lg">
+                    I create engaging content, optimize websites, and craft stories that resonate. One year of experience in sports content with <span class="font-semibold text-blue-600">ChakDeBharat</span> has sharpened my skills in both writing and digital strategy.
+                </p>
+                <div class="space-y-4 sm:space-y-0 sm:space-x-6">
+                    <a href="#contact" class="inline-block px-8 py-3 text-lg font-semibold text-white accent-color rounded-xl shadow-lg hover:bg-blue-600 transition duration-300 hover-lift">
+                        Hire Me
+                    </a>
+                    <a href="#portfolio" class="inline-block px-8 py-3 text-lg font-semibold accent-text border-2 border-blue-500 rounded-xl hover:bg-blue-50 transition duration-300 hover-lift">
+                        View Portfolio
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. About Me Section -->
+        <section id="about" class="py-16 bg-white rounded-2xl shadow-xl my-10">
+            <div class="container mx-auto flex flex-col lg:flex-row items-center gap-10">
+                <!-- Photo Placeholder -->
+                <div class="w-full lg:w-1/3 flex justify-center">
+                    <div class="w-64 h-64 bg-gray-200 rounded-full flex items-center justify-center overflow-hidden shadow-2xl border-4 border-blue-500/50">
+                        <svg class="w-32 h-32 text-gray-400" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                        </svg>
+                        <!-- In a real deployment, replace the SVG with a professional photo -->
+                        <p class="absolute text-sm text-gray-600 mt-20">Your Professional Photo</p>
+                    </div>
+                </div>
+                <!-- Bio -->
+                <div class="w-full lg:w-2/3 p-4">
+                    <h2 class="text-4xl font-bold mb-4 accent-text">About Me</h2>
+                    <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+                        I am Aditya Upreti, a dedicated and proactive student passionate about the world of digital content. My journey spans from crafting compelling narratives to the technical precision of SEO and digital content management. I possess a strong foundation in <span class="font-semibold">Content Writing</span>, <span class="font-semibold">Blogging</span>, <span class="font-semibold">SEO Optimization</span>, and managing websites using <span class="font-semibold">WordPress</span>.
+                    </p>
+                    <p class="text-lg text-gray-700 leading-relaxed">
+                        Beyond the keywords and articles, I am a dedicated sports enthusiast. This deep passion for sports—from cricket and kabaddi to boxing and table tennis—allows me to write with authority, excitement, and genuine insight, ensuring my sports content is always engaging and accurate. Let's create something powerful together.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Skills Section -->
+        <section id="skills" class="py-16 my-10">
+            <h2 class="text-4xl font-bold text-center mb-12 accent-text">Core Expertise</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+
+                <!-- Skill Card 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center hover-lift transition duration-300 border-b-4 border-blue-500">
+                    <svg class="w-10 h-10 accent-text mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                    <p class="font-semibold text-gray-800">Content Writing</p>
+                </div>
+                <!-- Skill Card 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center hover-lift transition duration-300 border-b-4 border-blue-500">
+                    <svg class="w-10 h-10 accent-text mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 2v10a2 2 0 01-2 2m-10-2h4m-4 0h.01M7 12h3m-3 0h.01M7 8h10m-3.5-4a1.5 1.5 0 010 3m0-3h-2a1.5 1.5 0 00-1.5 1.5V6"></path></svg>
+                    <p class="font-semibold text-gray-800">Blogging</p>
+                </div>
+                <!-- Skill Card 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center hover-lift transition duration-300 border-b-4 border-blue-500">
+                    <svg class="w-10 h-10 accent-text mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 13a3 3 0 100-6 3 3 0 000 6z"></path></svg>
+                    <p class="font-semibold text-gray-800">SEO Optimization</p>
+                </div>
+                <!-- Skill Card 4 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center hover-lift transition duration-300 border-b-4 border-blue-500">
+                    <svg class="w-10 h-10 accent-text mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1.5-1.5M10.5 13L9 20l-1.5-1.5M12 17l-1.5-1.5m-1.5-1.5l-1.5 1.5m6-6L17 5m-1.5-1.5L17 5m-1.5-1.5L17 5m-1.5-1.5L17 5"></path></svg>
+                    <p class="font-semibold text-gray-800">WordPress Dev</p>
+                </div>
+                <!-- Skill Card 5 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center hover-lift transition duration-300 border-b-4 border-blue-500">
+                    <svg class="w-10 h-10 accent-text mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.726a2 2 0 01-1.79-2.894l3.5-7z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7v10h4V7H7zM17 7v10h4V7h-4z"></path></svg>
+                    <p class="font-semibold text-gray-800">Sports Content</p>
+                </div>
+                <!-- Skill Card 6 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center hover-lift transition duration-300 border-b-4 border-blue-500">
+                    <svg class="w-10 h-10 accent-text mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6a2 2 0 012-2h2a2 2 0 012 2v13m-3-4H9m7 0h-4M7 8h10"></path></svg>
+                    <p class="font-semibold text-gray-800">Digital Marketing</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Experience Section -->
+        <section id="experience" class="py-16 bg-white rounded-2xl shadow-xl my-10 p-8">
+            <h2 class="text-4xl font-bold text-center mb-12 accent-text">Professional Experience</h2>
+
+            <div class="max-w-4xl mx-auto">
+                <div class="relative pl-8 sm:pl-32 py-6 group">
+                    <!-- Line connecting events -->
+                    <div class="h-full w-1 accent-color absolute inset-0 hidden sm:block"></div>
+                    <!-- Bullet point -->
+                    <div class="w-4 h-4 rounded-full bg-blue-500 absolute left-0 sm:left-28 top-6 z-10 hidden sm:block"></div>
+
+                    <div class="bg-gray-50 p-6 rounded-xl shadow-md border-l-4 border-blue-500 sm:border-l-0 sm:ml-4">
+                        <p class="text-sm font-semibold text-gray-500 uppercase mb-1">2024 - Present (1 Year)</p>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-1">Content Writer</h3>
+                        <h4 class="text-xl accent-text mb-4">ChakDeBharat</h4>
+                        <ul class="list-disc ml-5 text-gray-700 space-y-2">
+                            <li>Authored, edited, and published high-quality sports news, analysis, and feature articles focused on Indian and international sports.</li>
+                            <li>Executed SEO best practices (keyword research, on-page optimization) to significantly increase organic traffic and content visibility.</li>
+                            <li>Managed and grew social media presence across key platforms, driving user engagement and article shares.</li>
+                            <li>Conducted post-publication analysis on content performance, leveraging data to refine writing and optimization strategies.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Portfolio Section -->
+        <section id="portfolio" class="py-16 my-10">
+            <h2 class="text-4xl font-bold text-center mb-12 accent-text">Selected Content Portfolio</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Article Card 1 -->
+                <a href="https://chakdebharat.com/india-shines-in-world-boxing-cup/" target="_blank" class="bg-white rounded-xl shadow-lg p-6 hover-lift transition duration-300 block group border-t-4 border-blue-500">
+                    <h3 class="text-xl font-semibold text-gray-900 group-hover:accent-text transition duration-150 mb-2">India shines in World Boxing Cup</h3>
+                    <p class="text-sm text-gray-500 mb-4">Content Writing, Sports, News</p>
+                    <p class="text-gray-700">A detailed report covering India's medal haul and standout performances at the global boxing event.</p>
+                </a>
+
+                <!-- Article Card 2 -->
+                <a href="https://chakdebharat.com/lakshya-sen-shines-again-at-australia-open-2025/" target="_blank" class="bg-white rounded-xl shadow-lg p-6 hover-lift transition duration-300 block group border-t-4 border-blue-500">
+                    <h3 class="text-xl font-semibold text-gray-900 group-hover:accent-text transition duration-150 mb-2">Lakshya Sen shines again at Australia Open 2025</h3>
+                    <p class="text-sm text-gray-500 mb-4">SEO Optimization, Sports, Badminton</p>
+                    <p class="text-gray-700">Analyzing the sensational run of Lakshya Sen and key takeaways from his final performance.</p>
+                </a>
+
+                <!-- Article Card 3 -->
+                <a href="https://chakdebharat.com/india-womens-kabaddi-team-reigns-supreme-again-champions-of-the-world-cup/" target="_blank" class="bg-white rounded-xl shadow-lg p-6 hover-lift transition duration-300 block group border-t-4 border-blue-500">
+                    <h3 class="text-xl font-semibold text-gray-900 group-hover:accent-text transition duration-150 mb-2">India Women’s Kabaddi Team reigns supreme again – Champions of the World Cup</h3>
+                    <p class="text-sm text-gray-500 mb-4">Content Writing, Sports, Kabaddi</p>
+                    <p class="text-gray-700">Champions of the World Cup: A feature celebrating the team's dominant performance.</p>
+                </a>
+
+                <!-- Article Card 4 -->
+                <a href="https://chakdebharat.com/a-historic-silver-indias-u19-boys-make-history-in-table-tennis/" target="_blank" class="bg-white rounded-xl shadow-lg p-6 hover-lift transition duration-300 block group border-t-4 border-blue-500">
+                    <h3 class="text-xl font-semibold text-gray-900 group-hover:accent-text transition duration-150 mb-2">A Historic Silver: India’s U19 boys make history in Table Tennis</h3>
+                    <p class="text-sm text-gray-500 mb-4">SEO, Blogging, Sports</p>
+                    <p class="text-gray-700">Capturing the excitement of India's unprecedented achievement in youth Table Tennis.</p>
+                </a>
+
+                <!-- Article Card 5 -->
+                <a href="https://chakdebharat.com/indians-steal-the-show-at-wpl-auction-2026/" target="_blank" class="bg-white rounded-xl shadow-lg p-6 hover-lift transition duration-300 block group border-t-4 border-blue-500">
+                    <h3 class="text-xl font-semibold text-gray-900 group-hover:accent-text transition duration-150 mb-2">Indians steal the show at WPL Auction 2026</h3>
+                    <p class="text-sm text-gray-500 mb-4">Content Writing, Cricket, Analysis</p>
+                    <p class="text-gray-700">In-depth analysis of the Women's Premier League auction strategies and top picks.</p>
+                </a>
+
+                <!-- Article Card 6 -->
+                <a href="https://chakdebharat.com/india-vs-south-africa-odi-series-2025-kohli-rohit-return/" target="_blank" class="bg-white rounded-xl shadow-lg p-6 hover-lift transition duration-300 block group border-t-4 border-blue-500">
+                    <h3 class="text-xl font-semibold text-gray-900 group-hover:accent-text transition duration-150 mb-2">India vs South Africa ODI Series 2025 – Kohli & Rohit return</h3>
+                    <p class="text-sm text-gray-500 mb-4">News Reporting, Sports, SEO</p>
+                    <p class="text-gray-700">Pre-series hype piece focusing on the return of veteran players and series expectations.</p>
+                </a>
+
+                <!-- Article Card 7 (Added) -->
+                <a href="https://chakdebharat.com/bfi-appoints-santiago-nieva-as-womens-team-head-coach/" target="_blank" class="bg-white rounded-xl shadow-lg p-6 hover-lift transition duration-300 block group border-t-4 border-blue-500">
+                    <h3 class="text-xl font-semibold text-gray-900 group-hover:accent-text transition duration-150 mb-2">BFI appoints Santiago Nieva as Women’s Team Head Coach</h3>
+                    <p class="text-sm text-gray-500 mb-4">Sports News, Content, Leadership</p>
+                    <p class="text-gray-700">Breaking news and analysis on the appointment of the new Head Coach for the Women's Team.</p>
+                </a>
+
+            </div>
+            <div class="text-center mt-12">
+                <a href="https://chakdebharat.com/" target="_blank" class="inline-block px-8 py-3 text-lg font-semibold accent-text border-2 border-blue-500 rounded-xl hover:bg-blue-50 transition duration-300 hover-lift">
+                    More Articles on ChakDeBharat →
+                </a>
+            </div>
+        </section>
+
+        <!-- 7. Contact Section -->
+        <section id="contact" class="py-16 my-10 bg-white rounded-2xl shadow-xl p-8">
+            <h2 class="text-4xl font-bold text-center mb-12 accent-text">Let's Connect</h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <!-- Contact Details -->
+                <div class="space-y-8">
+                    <h3 class="text-2xl font-semibold text-gray-800">Direct Contact</h3>
+                    
+                    <div class="flex items-center space-x-4">
+                        <svg class="w-8 h-8 accent-text flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h14a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2V5zm6 4l3 3m0 0l3-3m-3 3v6"></path></svg>
+                        <div>
+                            <p class="text-gray-500">Phone</p>
+                            <p class="font-medium text-gray-800">+91 63936 60994</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-4">
+                        <svg class="w-8 h-8 accent-text flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        <div>
+                            <p class="text-gray-500">Email</p>
+                            <p class="font-medium text-gray-800">aupreti324@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <h3 class="text-2xl font-semibold text-gray-800 mt-10">Follow Me</h3>
+                    <div class="flex space-x-6">
+                        <!-- LinkedIn -->
+                        <a href="https://linkedin.com/in/adityaupreti" target="_blank" class="text-gray-500 hover:text-blue-700 transition duration-300">
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.48v-5.592c0-1.336-.027-3.06-1.85-3.06-1.85 0-2.136 1.443-2.136 2.964v5.688H9.498V9.522h3.344v1.532h.047c.465-.888 1.62-1.815 3.224-1.815 3.447 0 4.088 2.268 4.088 5.228v6.005zM5.234 7.27C4.154 7.27 3.5 6.31 3.5 5.268c0-1.042.654-1.87 1.734-1.87 1.08 0 1.734.828 1.734 1.87 0 1.042-.654 1.952-1.734 1.952zM6.968 20.452H3.5V9.522h3.468v10.93z" /></svg>
+                        </a>
+                        <!-- Instagram -->
+                        <a href="https://www.instagram.com/aditya123ff?igsh=ODM5dHJxcjJ0NGpl" target="_blank" class="text-gray-500 hover:text-pink-600 transition duration-300">
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07c3.277.15 4.924 1.986 5.076 5.24.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.153 3.254-1.99 5.09-5.076 5.24-1.265.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07c-3.26-.152-4.907-1.989-5.078-5.24-.057-1.264-.069-1.644-.069-4.849 0-3.204.012-3.584-.069-4.849.152-3.254 1.987-5.09 5.078-5.24 1.265-.058 1.644-.069 4.849-.069zm0 1.458c-3.149 0-3.528.012-4.793.069-2.612.122-4.087 1.41-4.21 4.025-.057 1.265-.069 1.645-.069 4.849 0 3.204.012 3.584.069 4.849.123 2.612 1.598 3.901 4.21 4.024 1.265.058 1.644.069 4.793.069 3.149 0 3.528-.012 4.793-.069 2.612-.123 4.088-1.41 4.211-4.025.057-1.264.069-1.644.069-4.849 0-3.204-.012-3.584-.069-4.849-.123-2.612-1.598-3.901-4.211-4.024-1.265-.058-1.644-.069-4.793-.069zm0 2.22c2.515 0 4.545 2.03 4.545 4.545s-2.03 4.545-4.545 4.545-4.545-2.03-4.545-4.545 2.03-4.545 4.545-4.545zm0 1.458c-1.705 0-3.087 1.382-3.087 3.087s1.382 3.087 3.087 3.087 3.087-1.382 3.087-3.087-1.382-3.087-3.087-3.087zm5.55-3.023c.535 0 .973.438.973.973s-.438.973-.973.973-.973-.438-.973-.973.438-.973.973-.973z"/></svg>
+                        </a>
+                        <!-- Twitter/X (Placeholder for Blogger/Other Link) -->
+                        <a href="https://twitter.com/adityaupreti" target="_blank" class="text-gray-500 hover:text-gray-900 transition duration-300">
+                            <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.144h3.68l-8.52 9.876 10.6 12.879H16.48l-7.7-9.358-8.875 9.358H.79l9.04-9.613L.367 1.144h3.815l6.59 8.275 5.15-8.275h3.018zM17.15 21.01H18.59L5.345 2.912H3.88l13.27 18.098z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="p-6 bg-gray-50 rounded-xl shadow-inner">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-6">Send Me a Message</h3>
+                    <form id="contact-form" onsubmit="handleFormSubmit(event)">
+                        <div class="mb-4">
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Your Name</label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 transition duration-150">
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Your Email</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 transition duration-150">
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message / Project Details</label>
+                            <textarea id="message" name="message" rows="4" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 transition duration-150"></textarea>
+                        </div>
+                        <button type="submit" id="submit-btn" class="w-full px-6 py-3 text-lg font-semibold text-white accent-color rounded-xl shadow-md hover:bg-blue-600 transition duration-300">
+                            Send Message
+                        </button>
+                    </form>
+                    <div id="form-message" class="mt-4 text-center font-semibold hidden rounded-lg p-3"></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 8. Footer -->
+    <footer class="bg-gray-800 text-white py-10 mt-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="#about" class="text-gray-400 hover:text-white transition duration-150">About</a>
+                <a href="#portfolio" class="text-gray-400 hover:text-white transition duration-150">Portfolio</a>
+                <a href="#contact" class="text-gray-400 hover:text-white transition duration-150">Contact</a>
+            </div>
+            <div class="flex justify-center space-x-6 mb-6">
+                <!-- Social Icons in Footer -->
+                <a href="https://linkedin.com/in/adityaupreti" target="_blank" class="text-gray-400 hover:text-blue-500 transition duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.48v-5.592c0-1.336-.027-3.06-1.85-3.06-1.85 0-2.136 1.443-2.136 2.964v5.688H9.498V9.522h3.344v1.532h.047c.465-.888 1.62-1.815 3.224-1.815 3.447 0 4.088 2.268 4.088 5.228v6.005zM5.234 7.27C4.154 7.27 3.5 6.31 3.5 5.268c0-1.042.654-1.87 1.734-1.87 1.08 0 1.734.828 1.734 1.87 0 1.042-.654 1.952-1.734 1.952zM6.968 20.452H3.5V9.522h3.468v10.93z" /></svg>
+                </a>
+                <a href="https://www.instagram.com/aditya123ff?igsh=ODM5dHJxcjJ0NGpl" target="_blank" class="text-gray-400 hover:text-pink-600 transition duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07c3.277.15 4.924 1.986 5.076 5.24.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.153 3.254-1.99 5.09-5.076 5.24-1.265.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07c-3.26-.152-4.907-1.989-5.078-5.24-.057-1.264-.069-1.644-.069-4.849 0-3.204.012-3.584-.069-4.849.152-3.254 1.987-5.09 5.078-5.24 1.265-.058 1.644-.069 4.849-.069zm0 1.458c-3.149 0-3.528.012-4.793.069-2.612.122-4.087 1.41-4.21 4.025-.057 1.265-.069 1.645-.069 4.849 0 3.204.012 3.584.069 4.849.123 2.612 1.598 3.901 4.21 4.024 1.265.058 1.644.069 4.793.069 3.149 0 3.528-.012 4.793-.069 2.612-.123 4.088-1.41 4.211-4.025.057-1.264.069-1.644.069-4.849 0-3.204-.012-3.584-.069-4.849-.123-2.612-1.598-3.901-4.211-4.024-1.265-.058-1.644-.069-4.793-.069zm0 2.22c2.515 0 4.545 2.03 4.545 4.545s-2.03 4.545-4.545 4.545-4.545-2.03-4.545-4.545 2.03-4.545 4.545-4.545zm0 1.458c-1.705 0-3.087 1.382-3.087 3.087s1.382 3.087 3.087 3.087 3.087-1.382 3.087-3.087-1.382-3.087-3.087-3.087zm5.55-3.023c.535 0 .973.438.973.973s-.438.973-.973.973-.973-.438-.973-.973.438-.973.973-.973z"/></svg>
+                </a>
+            </div>
+            <p class="text-sm text-gray-500">&copy; 2025 Aditya Upreti. All rights reserved. | Content & SEO Specialist</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu, Smooth Scrolling, and Form Simulation -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const navLinks = mobileMenu.querySelectorAll('a');
+
+            // 1. Mobile Menu Toggle
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Close mobile menu when a link is clicked
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+        });
+
+        // 2. Contact Form Submission Handler (Simulation only - no real backend)
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            const submitBtn = document.getElementById('submit-btn');
+            const formMessage = document.getElementById('form-message');
+            const form = document.getElementById('contact-form');
+            
+            // Disable button and show loading state
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Sending...';
+            
+            formMessage.classList.add('hidden');
+
+            // Simulate API call/submission delay
+            setTimeout(() => {
+                // Re-enable button
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Send Message';
+
+                // Display success message
+                formMessage.classList.remove('hidden');
+                formMessage.classList.remove('bg-red-100', 'text-red-700');
+                formMessage.classList.add('bg-green-100', 'text-green-700');
+                formMessage.textContent = '✅ Message Sent! Thank you for reaching out. I will respond shortly.';
+
+                // Optionally clear the form
+                form.reset();
+            }, 1500); // 1.5 second delay
+        }
+
+    </script>
+</body>
+</html>
